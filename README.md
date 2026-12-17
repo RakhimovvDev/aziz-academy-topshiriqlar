@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **63%**  (112/179 mavzu)
+`█████████████░░░░░░░` **63%**  (113/179 mavzu)
 
-- ⭐ Jami ball: **179268**
-- 📤 GitHubga yuborilgan topshiriqlar: **2143**
+- ⭐ Jami ball: **179643**
+- 📤 GitHubga yuborilgan topshiriqlar: **2144**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **Dunder metodlar - 1: __str__, __repr__**
+**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **Dunder metodlar - 2: __len__, __eq__, __lt__**
 
-➡️ Keyingi mavzu: *Dunder metodlar - 2: __len__, __eq__, __lt__*
+➡️ Keyingi mavzu: *Abstract Base Class (ABC) - abc moduli, majburiy metodlar*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -28,8 +28,8 @@
 - ✅ super() va override - ota-klass metodini chaqirish
 - ✅ Polimorfizm - bir metod, turli xulq
 - ✅ Composition vs Inheritance ⭐ - qachon meros, qachon kompozitsiya
-- ✅ Dunder metodlar - 1: __str__, __repr__  ← yetgan joyingiz
-- ⬜ Dunder metodlar - 2: __len__, __eq__, __lt__
+- ✅ Dunder metodlar - 1: __str__, __repr__
+- ✅ Dunder metodlar - 2: __len__, __eq__, __lt__  ← yetgan joyingiz
 - ⬜ Abstract Base Class (ABC) - abc moduli, majburiy metodlar
 - ⬜ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
 - ⬜ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
@@ -51,7 +51,7 @@
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
-| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `██████░░░░` 61% | 11/18 |
+| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `███████░░░` 67% | 12/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
@@ -66,4 +66,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-17 10:21</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-17 11:04</sub>
