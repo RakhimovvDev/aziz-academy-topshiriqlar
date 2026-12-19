@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`█████████████░░░░░░░` **63%**  (113/179 mavzu)
+`█████████████░░░░░░░` **64%**  (114/179 mavzu)
 
-- ⭐ Jami ball: **180183**
-- 📤 GitHubga yuborilgan topshiriqlar: **2158**
+- ⭐ Jami ball: **181049**
+- 📤 GitHubga yuborilgan topshiriqlar: **2159**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **Dunder metodlar - 2: __len__, __eq__, __lt__**
+**MODUL 9 — OOP (Obyektga Yo'naltirilgan Dasturlash)** → **Abstract Base Class (ABC) - abc moduli, majburiy metodlar**
 
-➡️ Keyingi mavzu: *Abstract Base Class (ABC) - abc moduli, majburiy metodlar*
+➡️ Keyingi mavzu: *dataclasses ⭐ - sodda model yozishning zamonaviy yo'li*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -29,8 +29,8 @@
 - ✅ Polimorfizm - bir metod, turli xulq
 - ✅ Composition vs Inheritance ⭐ - qachon meros, qachon kompozitsiya
 - ✅ Dunder metodlar - 1: __str__, __repr__
-- ✅ Dunder metodlar - 2: __len__, __eq__, __lt__  ← yetgan joyingiz
-- ⬜ Abstract Base Class (ABC) - abc moduli, majburiy metodlar
+- ✅ Dunder metodlar - 2: __len__, __eq__, __lt__
+- ✅ Abstract Base Class (ABC) - abc moduli, majburiy metodlar  ← yetgan joyingiz
 - ⬜ dataclasses ⭐ - sodda model yozishning zamonaviy yo'li
 - ⬜ 🛠 Loyiha: Bank hisobi tizimi - Account, Transaction klasslari
 - ⬜ 🛠 Loyiha: Student / Course modeli - OOP + fayl saqlash
@@ -51,7 +51,7 @@
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
 | 8 | ✅ Xatolar, Test va Debug | `██████████` 100% | 11/11 |
-| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `███████░░░` 67% | 12/18 |
+| 9 | 🔸 OOP (Obyektga Yo'naltirilgan Dasturlash) | `███████░░░` 72% | 13/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
 | 12 | ⬜ Algoritmlar va Ma'lumot Strukturalari | `░░░░░░░░░░` 0% | 0/12 |
@@ -66,4 +66,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-19 10:29</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-19 11:12</sub>
